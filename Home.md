@@ -8,13 +8,13 @@ This page contains information about Blox OS, its features, guidelines, and freq
 
 ## 💻 1. What Is Blox OS?
 
-Blox OS is a web-based operating system experience designed with students in mind. It provides a simple interface with different tools and features in one place.
+Blox OS is a proxy and a game website for school to unblock games
 
 ## ⚙️ 2. Features
 
-- **User Interface:** Easy-to-use operating system interface.
-- **Web-Based:** Access through a supported browser.
-- **Tools:** Various built-in features and utilities.
+- **Games:** Fully working games.
+- **Cloud Games:** Has almost all the stuff that you need.
+- **AI chat bot:** can help with your home work.
 - **Updates:** New improvements and features may be added over time.
 
 ## 📜 3. Rules
